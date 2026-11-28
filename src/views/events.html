@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upcoming events • Campus Connect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/events.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/events"><span class="brand-icon">C</span> Campus Connect</a>
+      <div class="account"><span id="user-email">Member</span><button class="small-button" id="logout">Sign out</button></div>
+    </div>
+  </header>
+  <main class="container page-content">
+    <div class="section-tag">CAMPUS LIFE</div>
+    <h1>What's happening on campus</h1>
+    <p class="page-lead">Find your next community event, learn something new and meet people.</p>
+    <div class="events-heading"><h2>Upcoming events</h2><span id="event-count" class="count-pill" hidden></span></div>
+    <div id="status" class="status" role="status">Loading events…</div>
+    <div id="events" class="event-grid" aria-live="polite"></div>
+    <div id="error-actions" hidden><button class="small-button" id="retry">Try again</button></div>
+  </main>
+  <footer class="footer container">Campus Connect · TU Sofia · Exercise 2</footer>
+</body>
+</html>

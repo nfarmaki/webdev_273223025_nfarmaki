@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in • Campus Connect</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="/static/js/login.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-intro">
+      <div class="brand"><span class="brand-icon">C</span> Campus Connect</div>
+      <span class="eyebrow">Your campus, together.</span>
+      <h1>Discover what’s happening next.</h1>
+      <p>Workshops, hackathons, creative meetups and more—all in one place for student clubs.</p>
+      <div class="hero-note">✦ Discover events organised by your campus community</div>
+    </section>
+    <section class="login-panel">
+      <div class="login-card">
+        <h2>Welcome back</h2>
+        <p class="muted">Sign in to explore upcoming events.</p>
+        <form id="login-form">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="username" placeholder="student@example.com" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          <p id="form-error" class="error" role="alert" hidden></p>
+          <button id="submit" type="submit">Sign in →</button>
+        </form>
+        <div class="demo-box"><strong>Demo account</strong><p>Email: <code>student@example.com</code></p><p>Password: <code>Campus123!</code></p></div>
+        <p class="fineprint">Exercise 2 · Local demo only. Google sign-in comes later.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
